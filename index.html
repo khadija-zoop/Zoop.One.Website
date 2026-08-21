@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zoop — Motor Insurance Ecosystem Platform</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="navbar-bar">
+    <div class="navbar-logo">ZOOP</div>
+    <nav class="navbar-links">
+      <button class="nav-trigger" id="solutionsTrigger" aria-expanded="false">Solutions <span class="chev">▾</span></button>
+      <a class="nav-link" href="#">Products</a>
+      <a class="nav-link" href="#">Resources</a>
+      <a class="nav-link" href="#">Careers</a>
+      <a class="nav-link" href="#">About</a>
+    </nav>
+    <button class="btn-cta-pill">Contact Us</button>
+  </div>
+
+  <div class="mega-menu" id="solutionsMenu" hidden>
+    <div class="mega-banner">
+      <p class="mega-banner-title">Zoop Solutions <span class="chev-dark">›</span> <span class="badge-pill">7 SOLUTIONS</span></p>
+      <p class="mega-banner-desc">Grouped by pre-bundled, ready-to-integrate offerings — not raw APIs, but a packaged outcome.</p>
+    </div>
+    <div class="mega-cols">
+      <div class="mega-col">
+        <p class="mega-col-heading">USE CASES</p>
+        <div class="mega-groups">
+          <div class="mega-group">
+            <p class="mega-group-title">Motor Insurance <span class="caret">›</span></p>
+            <p class="mega-item">Motor Suite</p><p class="mega-item">MSI</p><p class="mega-item">Claims</p><p class="mega-item">MIO</p>
+          </div>
+          <div class="mega-group">
+            <p class="mega-group-title">Banking &amp; NBFC <span class="caret">›</span></p>
+            <p class="mega-item">PDD</p><p class="mega-item">AML Check</p><p class="mega-item">Bank Account Verification</p>
+          </div>
+          <div class="mega-group">
+            <p class="mega-group-title">Gaming <span class="caret">›</span></p>
+            <p class="mega-item">Face Liveness Detection</p><p class="mega-item">Identity Verification</p>
+          </div>
+          <div class="mega-group">
+            <p class="mega-group-title">Retail <span class="caret">›</span></p>
+            <p class="mega-item">Business Locator</p><p class="mega-item">Business Verification</p>
+          </div>
+          <div class="mega-group">
+            <p class="mega-group-title">Background Verification <span class="caret">›</span></p>
+            <p class="mega-item">Identity Checks (PAN, Aadhaar, DL, EPFO)</p><p class="mega-item">AML Screening</p>
+          </div>
+          <div class="mega-group">
+            <p class="mega-group-title">Digital Contracting <span class="caret">›</span></p>
+            <p class="mega-item">Aadhaar eSign</p><p class="mega-item">e-Stamp</p>
+          </div>
+        </div>
+      </div>
+      <div class="mega-col">
+        <p class="mega-col-heading">INDUSTRIES</p>
+        <div class="mega-industries">
+          <p class="mega-industry">Motor Insurance <span class="caret">›</span></p>
+          <p class="mega-industry">Banking &amp; NBFC <span class="caret">›</span></p>
+          <p class="mega-industry">Gaming <span class="caret">›</span></p>
+          <p class="mega-industry">Retail <span class="caret">›</span></p>
+          <p class="mega-industry">Background Verification <span class="caret">›</span></p>
+          <p class="mega-industry">Digital Contracting <span class="caret">›</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="mega-footer">
+      <a class="mega-footer-link" href="#">See Zoop's latest updates</a>
+      <button class="btn-outline-pill">View all solutions</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">ZOOP</p>
+      <h1 class="hero-title">A technology partner across the motor insurance ecosystem — and the infrastructure behind it.</h1>
+      <p class="hero-sub">Zoop connects onboarding, motor survey &amp; inspection, and claims into one platform — with contracting and identity verification built in, not bolted on.</p>
+    </div>
+    <div class="hero-mockup">
+      <div class="mockup-titlebar"><span></span><span></span><span></span></div>
+      <div class="mockup-body">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#808080" stroke-width="1.4"/><path d="M7 15l3-3 3 2 4-5" stroke="#808080" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p>PRODUCT SCREENSHOT — motor ecosystem dashboard</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS / METRICS ============ -->
+  <section class="stats-metrics">
+    <p class="trusted-heading">TRUSTED BY TEAMS BUILDING ON ZOOP</p>
+    <div class="trusted-logo-row">
+      <span class="trusted-logo-chip">Northbridge</span>
+      <span class="trusted-logo-chip">Meridian</span>
+      <span class="trusted-logo-chip">PlayVerse</span>
+      <span class="trusted-logo-chip">MartHub</span>
+      <span class="trusted-logo-chip">HireSure</span>
+    </div>
+
+    <div class="proof-block">
+      <div class="proof-intro">
+        <p class="eyebrow-green">PROVEN IN THE FIELD</p>
+        <h2 class="proof-title">Shipped, not promised.</h2>
+        <p class="proof-desc">A sample of outcomes already live across the motor ecosystem — illustrative pending named case-study sign-off.</p>
+      </div>
+
+      <div class="proof-carousel">
+        <div class="proof-viewport" id="proofViewport">
+          <div class="proof-track" id="proofTrack">
+
+            <article class="proof-card">
+              <div class="proof-card-text">
+                <p class="proof-for">FOR A LEADING MOTOR INSURER</p>
+                <p class="proof-industry"><span class="dot"></span>Motor Insurance</p>
+                <h3>Claims that close without manual re-entry</h3>
+                <p>Rebuilt the claims intake-to-settlement flow so structured data moves automatically from FNOL to close — no manual re-entry between stages.</p>
+              </div>
+              <div class="proof-card-quote">
+                <p class="quote-mark">“</p>
+                <p class="quote-text">[Placeholder — pending a real customer quote about working with Zoop on the motor ecosystem.]</p>
+                <p class="quote-attr">— [Name], [Title] · [Company]</p>
+              </div>
+            </article>
+
+            <article class="proof-card">
+              <div class="proof-card-text">
+                <p class="proof-for">FOR A MULTI-STATE MGA</p>
+                <p class="proof-industry"><span class="dot"></span>Motor Insurance</p>
+                <h3>One surface instead of five vendors</h3>
+                <p>Replaced a five-vendor onboarding stack with one integrated surface spanning KYC, inspection, and policy issuance.</p>
+              </div>
+              <div class="proof-card-quote">
+                <p class="quote-mark">“</p>
+                <p class="quote-text">[Placeholder — pending a real customer quote about working with Zoop on the motor ecosystem.]</p>
+                <p class="quote-attr">— [Name], [Title] · [Company]</p>
+              </div>
+            </article>
+
+            <article class="proof-card">
+              <div class="proof-card-text">
+                <p class="proof-for">FOR AN EXISTING CLAIMS PLATFORM</p>
+                <p class="proof-industry"><span class="dot"></span>Motor Insurance</p>
+                <h3>Exceptions caught before they reach an adjuster</h3>
+                <p>Embedded automated pre-clearance checks directly into the claims workflow, catching exceptions before they reach an adjuster.</p>
+              </div>
+              <div class="proof-card-quote">
+                <p class="quote-mark">“</p>
+                <p class="quote-text">[Placeholder — pending a real customer quote about working with Zoop on the motor ecosystem.]</p>
+                <p class="quote-attr">— [Name], [Title] · [Company]</p>
+              </div>
+            </article>
+
+            <article class="proof-card">
+              <div class="proof-card-text">
+                <p class="proof-for">FOR A BANKING &amp; NBFC LENDER</p>
+                <p class="proof-industry"><span class="dot"></span>Banking &amp; NBFC</p>
+                <h3>Loan files closed in days, not weeks</h3>
+                <p>Replaced a manual post-disbursal document chase with an automated checklist — closing loan files in days, not weeks.</p>
+              </div>
+              <div class="proof-card-quote">
+                <p class="quote-mark">“</p>
+                <p class="quote-text">[Placeholder — pending a real customer quote about working with Zoop on the motor ecosystem.]</p>
+                <p class="quote-attr">— [Name], [Title] · [Company]</p>
+              </div>
+            </article>
+
+            <article class="proof-card">
+              <div class="proof-card-text">
+                <p class="proof-for">FOR AN ONLINE GAMING PLATFORM</p>
+                <p class="proof-industry"><span class="dot"></span>Gaming</p>
+                <h3>Duplicate signups caught before the bonus pays out</h3>
+                <p>Cut duplicate-account signups by verifying identity and liveness at registration, not after a payout dispute.</p>
+              </div>
+              <div class="proof-card-quote">
+                <p class="quote-mark">“</p>
+                <p class="quote-text">[Placeholder — pending a real customer quote about working with Zoop on the motor ecosystem.]</p>
+                <p class="quote-attr">— [Name], [Title] · [Company]</p>
+              </div>
+            </article>
+
+            <article class="proof-card">
+              <div class="proof-card-text">
+                <p class="proof-for">FOR A NATIONAL RETAIL CHAIN</p>
+                <p class="proof-industry"><span class="dot"></span>Retail</p>
+                <h3>A live vendor registry, not a stale purchased list</h3>
+                <p>Replaced a purchased, stale vendor list with a live, verified business registry searchable by pincode.</p>
+              </div>
+              <div class="proof-card-quote">
+                <p class="quote-mark">“</p>
+                <p class="quote-text">[Placeholder — pending a real customer quote about working with Zoop on the motor ecosystem.]</p>
+                <p class="quote-attr">— [Name], [Title] · [Company]</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+        <div class="proof-dots" id="proofDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOLUTIONS BY PERSONA ============ -->
+  <section class="solutions-by-persona">
+    <p class="eyebrow-green center">SOLUTIONS BY WHO YOU ARE</p>
+    <h2 class="section-title center">The same platform, bundled differently for who you are.</h2>
+    <p class="section-sub center">We don't lead with a product list — we lead with what an insurer needs, what a bank needs, what any business verifying a user needs. The products underneath are the same; the framing is not.</p>
+
+    <div class="persona-stack">
+
+      <article class="persona-card" data-persona="motor-insurance">
+        <aside class="persona-sidebar">
+          <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5l7 2.6v5.6c0 4.8-3.1 8.4-7 9.8-3.9-1.4-7-5-7-9.8V5.1l7-2.6z" stroke="currentColor" stroke-width="1.6"/><path d="M8.7 12.2l2.3 2.3 4-4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <span class="persona-tag">MOTOR INSURANCE</span>
+          <h3>Run motor insurance end-to-end.</h3>
+          <p class="persona-desc">Onboarding, underwriting, claims, and policy contracting — Motor Suite, MSI, Claims, and ZoopSign working as one connected stack, not five disconnected vendors.</p>
+          <p class="trusted-by-label">TRUSTED BY</p>
+          <div class="trusted-chip-row">
+            <span class="trust-chip">Northbridge Insurance</span>
+            <span class="trust-chip">Apex General</span>
+            <span class="trust-chip">Suraksha Motor Co</span>
+          </div>
+          <div class="achievement-stats">
+            <div class="stat-block"><strong>50+</strong><span>insurers onboarded</span></div>
+            <div class="stat-block"><strong>2M+</strong><span>policies verified</span></div>
+          </div>
+          <button class="btn-outline-pill">View the Motor Insurance suite →</button>
+        </aside>
+        <div class="persona-products">
+          <div class="product-card">
+            <div class="product-head"><h4>Motor Suite</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>2M+</strong>policies processed</span></div>
+            <p class="product-sub">The core you already run on</p>
+            <hr>
+            <p class="product-desc">Onboarding, verification, and policy infrastructure — the established backbone your motor book already depends on.</p>
+            <a class="product-link" href="#">View Motor Suite →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>MSI</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>500K+</strong>vehicles scored</span></div>
+            <p class="product-sub">Motor data, sold as intelligence</p>
+            <hr>
+            <p class="product-desc">Motor Sales Intelligence turns the data your ecosystem already generates into pricing and risk intelligence, not just a survey record.</p>
+            <a class="product-link" href="#">View MSI →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>Claims</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>150K+</strong>claims settled</span></div>
+            <p class="product-sub">FNOL to settlement, connected</p>
+            <hr>
+            <p class="product-desc">One claims journey instead of a chain of handoffs — fraud checks and structured data move with the file.</p>
+            <a class="product-link" href="#">View Claims →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>ZoopSign</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>300K+</strong>documents signed</span></div>
+            <p class="product-sub">Policy contracting, built in</p>
+            <hr>
+            <p class="product-desc">eSign and eStamp for policy issuance and endorsements, without leaving the same flow.</p>
+            <a class="product-link" href="#">View ZoopSign →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="persona-card" data-persona="banking">
+        <aside class="persona-sidebar">
+          <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="3" width="16" height="18" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="7.5" y="7" width="2" height="2" fill="currentColor"/><rect x="14.5" y="7" width="2" height="2" fill="currentColor"/><rect x="7.5" y="11.5" width="2" height="2" fill="currentColor"/><rect x="14.5" y="11.5" width="2" height="2" fill="currentColor"/><rect x="9.5" y="16.5" width="5" height="4.5" fill="currentColor"/></svg></div>
+          <span class="persona-tag">BANKING &amp; NBFC</span>
+          <h3>Verify, lend, and disburse — without five separate integrations.</h3>
+          <p class="persona-desc">KYC onboarding, AML compliance, motor insurance, and post-disbursal paperwork — Unified Smart KYC Onboarding, AML Check, MIO, and PDD, through the same API surface.</p>
+          <p class="trusted-by-label">TRUSTED BY</p>
+          <div class="trusted-chip-row">
+            <span class="trust-chip">Meridian Bank</span>
+            <span class="trust-chip">Trustline NBFC</span>
+            <span class="trust-chip">CapitalCore</span>
+          </div>
+          <div class="achievement-stats">
+            <div class="stat-block"><strong>80+</strong><span>lenders onboarded</span></div>
+            <div class="stat-block"><strong>15M+</strong><span>KYC checks</span></div>
+          </div>
+          <button class="btn-outline-pill">View the Banking &amp; NBFC suite →</button>
+        </aside>
+        <div class="persona-products">
+          <div class="product-card">
+            <div class="product-head"><h4>Unified Smart KYC Onboarding</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>5M+</strong>customers onboarded</span></div>
+            <p class="product-sub">ID + business verification, one flow</p>
+            <hr>
+            <p class="product-desc">Combines individual and business verification into a single onboarding flow instead of stitching separate APIs together.</p>
+            <a class="product-link" href="#">View Unified Smart KYC Onboarding →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>AML Check</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>10M+</strong>checks run</span></div>
+            <p class="product-sub">Compliance before disbursal, not after</p>
+            <hr>
+            <p class="product-desc">Bank account, IFSC, and UPI verification catch red flags before money moves, not in a post-facto audit.</p>
+            <a class="product-link" href="#">View AML Check →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>MIO</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>80K+</strong>policies bundled</span></div>
+            <p class="product-sub">Motor insurance, at the point of loan</p>
+            <hr>
+            <p class="product-desc">Bundle motor insurance into the vehicle-finance journey itself, not a separate step after disbursal.</p>
+            <a class="product-link" href="#">View MIO →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>PDD</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>200K+</strong>loans processed</span></div>
+            <p class="product-sub">Post-disbursal, handled</p>
+            <hr>
+            <p class="product-desc">The paperwork that normally trails a loan for weeks gets collected and verified as part of the same flow.</p>
+            <a class="product-link" href="#">View PDD →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="persona-card" data-persona="gaming">
+        <aside class="persona-sidebar">
+          <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2.5" y="8" width="19" height="10" rx="5" stroke="currentColor" stroke-width="1.5"/><line x1="7" y1="11" x2="7" y2="15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="5" y1="13" x2="9" y2="13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="15" cy="12" r="1" fill="currentColor"/><circle cx="17" cy="14.5" r="1" fill="currentColor"/></svg></div>
+          <span class="persona-tag">GAMING</span>
+          <h3>Onboard real players, not bots or duplicate accounts.</h3>
+          <p class="persona-desc">Age verification, face-liveness checks, and payout compliance — Identity Verification, Fraud Prevention, and AML Check, built for how gaming platforms actually get abused.</p>
+          <p class="trusted-by-label">TRUSTED BY</p>
+          <div class="trusted-chip-row">
+            <span class="trust-chip">PlayVerse</span>
+            <span class="trust-chip">Skillzone</span>
+            <span class="trust-chip">NextLevel Gaming</span>
+          </div>
+          <div class="achievement-stats">
+            <div class="stat-block"><strong>30+</strong><span>platforms</span></div>
+            <div class="stat-block"><strong>5M+</strong><span>players verified</span></div>
+          </div>
+          <button class="btn-outline-pill">View the Gaming suite →</button>
+        </aside>
+        <div class="persona-products persona-products-3">
+          <div class="product-card">
+            <div class="product-head"><h4>Identity Verification</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>3M+</strong>players verified</span></div>
+            <p class="product-sub">Age and identity, confirmed at signup</p>
+            <hr>
+            <p class="product-desc">Aadhaar, PAN, or mobile-number verification confirms a real, eligible player before they can deposit or play.</p>
+            <a class="product-link" href="#">View Identity Verification →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>Fraud Prevention</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>1.2M+</strong>fraud attempts blocked</span></div>
+            <p class="product-sub">Stop multi-accounting before it starts</p>
+            <hr>
+            <p class="product-desc">Face Match and Face Liveness Detection catch the same person opening five accounts for bonus abuse, not just fake documents.</p>
+            <a class="product-link" href="#">View Fraud Prevention →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>AML Check</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>900K+</strong>payouts screened</span></div>
+            <p class="product-sub">Clean payouts, not compliance headaches</p>
+            <hr>
+            <p class="product-desc">Bank account and UPI verification confirm where winnings actually go before a payout clears.</p>
+            <a class="product-link" href="#">View AML Check →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="persona-card" data-persona="retail">
+        <aside class="persona-sidebar">
+          <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 9L4.7 4h14.6l1.2 5" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 9v11h17V9" stroke="currentColor" stroke-width="1.5"/><rect x="10" y="14" width="4" height="6" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="persona-tag">RETAIL</span>
+          <h3>Onboard customers and vendors without building two systems.</h3>
+          <p class="persona-desc">Customer KYC, vendor verification, and lead sourcing — Identity Verification, Business Verification, and Business Locator, whether you're onboarding a shopper or a supplier.</p>
+          <p class="trusted-by-label">TRUSTED BY</p>
+          <div class="trusted-chip-row">
+            <span class="trust-chip">MartHub</span>
+            <span class="trust-chip">Urban Bazaar</span>
+            <span class="trust-chip">Chainstore Retail</span>
+          </div>
+          <div class="achievement-stats">
+            <div class="stat-block"><strong>200+</strong><span>retail brands</span></div>
+            <div class="stat-block"><strong>1M+</strong><span>vendors verified</span></div>
+          </div>
+          <button class="btn-outline-pill">View the Retail suite →</button>
+        </aside>
+        <div class="persona-products persona-products-3">
+          <div class="product-card">
+            <div class="product-head"><h4>Identity Verification</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>700K+</strong>customers verified</span></div>
+            <p class="product-sub">Customer KYC, at checkout or signup</p>
+            <hr>
+            <p class="product-desc">Verify a customer's identity for high-value purchases or loyalty programs without adding friction to checkout.</p>
+            <a class="product-link" href="#">View Identity Verification →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>Business Verification</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>150K+</strong>vendors verified</span></div>
+            <p class="product-sub">Know your vendor before you onboard them</p>
+            <hr>
+            <p class="product-desc">GST and CIN verification confirm a supplier or seller is a real, registered business before they go live on your platform.</p>
+            <a class="product-link" href="#">View Business Verification →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>Business Locator</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>1M+</strong>businesses indexed</span></div>
+            <p class="product-sub">Find and verify businesses by pincode</p>
+            <hr>
+            <p class="product-desc">Discover and verify registered businesses by pincode, industry, and revenue — for vendor sourcing or retail expansion.</p>
+            <a class="product-link" href="#">View Business Locator →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="persona-card" data-persona="bgv">
+        <aside class="persona-sidebar">
+          <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><line x1="15" y1="15" x2="20.5" y2="20.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <span class="persona-tag">BACKGROUND VERIFICATION</span>
+          <h3>Verify a candidate's history, not just their claims.</h3>
+          <p class="persona-desc">Employment, identity, and document checks — Identity Verification, Business Verification, and Document Scanner, built for hiring and workforce checks at scale.</p>
+          <p class="trusted-by-label">TRUSTED BY</p>
+          <div class="trusted-chip-row">
+            <span class="trust-chip">HireSure</span>
+            <span class="trust-chip">WorkForce Check</span>
+            <span class="trust-chip">TalentGuard</span>
+          </div>
+          <div class="achievement-stats">
+            <div class="stat-block"><strong>40+</strong><span>enterprises</span></div>
+            <div class="stat-block"><strong>3M+</strong><span>checks completed</span></div>
+          </div>
+          <button class="btn-outline-pill">View the Background Verification suite →</button>
+        </aside>
+        <div class="persona-products persona-products-3">
+          <div class="product-card">
+            <div class="product-head"><h4>Identity Verification</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>2M+</strong>candidates checked</span></div>
+            <p class="product-sub">Identity and employment history, cross-checked</p>
+            <hr>
+            <p class="product-desc">EPFO verification confirms employment history; Aadhaar, PAN, and Driving License confirm identity — the same checks a manual background check firm runs, automated.</p>
+            <a class="product-link" href="#">View Identity Verification →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>Business Verification</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>300K+</strong>employers verified</span></div>
+            <p class="product-sub">Confirm a past employer actually exists</p>
+            <hr>
+            <p class="product-desc">GST and CIN verification catch fabricated employers before they make it into a reference check.</p>
+            <a class="product-link" href="#">View Business Verification →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>Document Scanner</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>1M+</strong>documents scanned</span></div>
+            <p class="product-sub">Physical documents, digitized and checked</p>
+            <hr>
+            <p class="product-desc">Scan and verify physical certificates and ID documents against government records, not just eyeball them.</p>
+            <a class="product-link" href="#">View Document Scanner →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="persona-card" data-persona="contracting">
+        <aside class="persona-sidebar">
+          <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.5 19.5v-4l11-11 4 4-11 11z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M13.5 9.5l4 4" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="persona-tag">DIGITAL CONTRACTING</span>
+          <h3>Any agreement, signed and stamped — no separate signing tool.</h3>
+          <p class="persona-desc">eSign, eStamp, and document scanning — dropped into your own flow instead of redirecting to a third-party signing page.</p>
+          <p class="trusted-by-label">TRUSTED BY</p>
+          <div class="trusted-chip-row">
+            <span class="trust-chip">DocuFlow</span>
+            <span class="trust-chip">AgreeNow</span>
+            <span class="trust-chip">PaperLess Corp</span>
+          </div>
+          <div class="achievement-stats">
+            <div class="stat-block"><strong>60+</strong><span>businesses</span></div>
+            <div class="stat-block"><strong>800K+</strong><span>documents signed</span></div>
+          </div>
+          <button class="btn-outline-pill">View ZoopSign →</button>
+        </aside>
+        <div class="persona-products persona-products-2">
+          <div class="product-card">
+            <div class="product-head"><h4>Aadhaar eSign</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>500K+</strong>signatures collected</span></div>
+            <p class="product-sub">Legally valid e-signatures, via Aadhaar</p>
+            <hr>
+            <p class="product-desc">Signers authenticate via Aadhaar and sign digitally — legally valid, no physical paperwork.</p>
+            <a class="product-link" href="#">View Aadhaar eSign →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-head"><h4>e-Stamp</h4><span class="usage-stat"><svg class="icon-svg icon-trend" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>200K+</strong>stamps issued</span></div>
+            <p class="product-sub">Stamp duty, handled digitally</p>
+            <hr>
+            <p class="product-desc">Apply e-Stamp to an agreement in the same flow as signing it, instead of a separate physical stamping errand.</p>
+            <a class="product-link" href="#">View e-Stamp →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ SOLUTIONS BY PRODUCT (MODULE DEEP-DIVES) ============ -->
+  <section class="solutions-by-product">
+    <p class="eyebrow-green center">WHAT'S INSIDE THIS SUITE</p>
+    <h2 class="section-title center">Four modules. One connected stack for insurers.</h2>
+
+    <div class="module-stack">
+
+      <!-- Module 1: Motor Suite — carousel with graphics -->
+      <article class="module-card">
+        <div class="module-sidebar">
+          <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5l7 2.6v5.6c0 4.8-3.1 8.4-7 9.8-3.9-1.4-7-5-7-9.8V5.1l7-2.6z" stroke="currentColor" stroke-width="1.6"/><path d="M8.7 12.2l2.3 2.3 4-4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <span class="persona-tag">MOTOR SUITE</span>
+          <h3>One suite for the entire policy lifecycle.</h3>
+          <p class="persona-desc">Vehicle verification, instant quoting, KYC onboarding, and policy issuance — four steps that used to need four vendors, now one connected stack.</p>
+          <button class="btn-outline-pill">View Motor Suite →</button>
+        </div>
+        <div class="module-carousel-area">
+          <div class="carousel-nav">
+            <span class="scroll-hint">Scroll for more</span>
+            <div class="carousel-arrows">
+              <button class="arrow-btn" data-dir="-1" aria-label="Previous">‹</button>
+              <button class="arrow-btn" data-dir="1" aria-label="Next">›</button>
+            </div>
+          </div>
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+              <div class="module-product-card">
+                <div class="graphic-slot"><svg class="icon-svg icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 13l1.4-4.6A2.2 2.2 0 017.5 7h9a2.2 2.2 0 012.1 1.4L20 13" stroke="currentColor" stroke-width="1.5"/><rect x="2.8" y="13" width="18.4" height="4" rx="1.4" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="17.2" r="1.3" fill="currentColor"/><circle cx="17" cy="17.2" r="1.3" fill="currentColor"/></svg></div>
+                <div class="module-product-content">
+                  <h4>Vehicle Verification</h4>
+                  <p class="product-sub">RC and chassis, checked instantly</p>
+                  <hr>
+                  <p class="product-desc">VIN, RC and chassis-number verification confirm the vehicle before a quote is even generated.</p>
+                  <a class="product-link" href="#">View Motor Insurance Vehicle API →</a>
+                </div>
+              </div>
+              <div class="module-product-card">
+                <div class="graphic-slot"><svg class="icon-svg icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 2L5 13.5h5.5L9.5 22l8-11.5H12L13 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+                <div class="module-product-content">
+                  <h4>Instant Quoting</h4>
+                  <p class="product-sub">A quote before the form is finished</p>
+                  <hr>
+                  <p class="product-desc">Vehicle data feeds straight into pricing, so quotes generate in the same flow as verification.</p>
+                  <a class="product-link" href="#">View Motor Insurance Vehicle API →</a>
+                </div>
+              </div>
+              <div class="module-product-card">
+                <div class="graphic-slot"><svg class="icon-svg icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2.5" y="5" width="19" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="8.5" cy="12" r="2" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 16.5c0-1.7 1.4-2.9 3-2.9s3 1.2 3 2.9" stroke="currentColor" stroke-width="1.5"/><line x1="14.5" y1="9.5" x2="19" y2="9.5" stroke="currentColor" stroke-width="1.5"/><line x1="14.5" y1="13" x2="19" y2="13" stroke="currentColor" stroke-width="1.5"/></svg></div>
+                <div class="module-product-content">
+                  <h4>KYC Onboarding</h4>
+                  <p class="product-sub">Identity, cleared in one pass</p>
+                  <hr>
+                  <p class="product-desc">Aadhaar, PAN and mobile checks collapse into a single onboarding step instead of a stack of forms.</p>
+                  <a class="product-link" href="#">View Identity Verification →</a>
+                </div>
+              </div>
+              <div class="module-product-card">
+                <div class="graphic-slot"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.5 19.5v-4l11-11 4 4-11 11z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M13.5 9.5l4 4" stroke="currentColor" stroke-width="1.5"/></svg></div>
+                <div class="module-product-content">
+                  <h4>Policy Issuance</h4>
+                  <p class="product-sub">Signed the moment it's approved</p>
+                  <hr>
+                  <p class="product-desc">Aadhaar eSign closes the policy in the same session it's approved — no separate contracting step.</p>
+                  <a class="product-link" href="#">View Digital Contracting →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Module 2: Unified Smart KYC Onboarding — connected flow -->
+      <article class="module-card module-flow">
+        <div class="module-flow-top">
+          <div class="module-flow-left">
+            <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="3" width="16" height="18" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="7.5" y="7" width="2" height="2" fill="currentColor"/><rect x="14.5" y="7" width="2" height="2" fill="currentColor"/><rect x="7.5" y="11.5" width="2" height="2" fill="currentColor"/><rect x="14.5" y="11.5" width="2" height="2" fill="currentColor"/><rect x="9.5" y="16.5" width="5" height="4.5" fill="currentColor"/></svg></div>
+            <div>
+              <span class="persona-tag">UNIFIED SMART KYC ONBOARDING</span>
+              <h3>Identity and business, verified in one flow.</h3>
+              <p class="persona-desc">Individual verification, business verification, AML screening, and fraud checks run as a single onboarding pipeline — not four integrations bolted together.</p>
+            </div>
+          </div>
+          <button class="btn-outline-pill">View Unified Smart KYC Onboarding →</button>
+        </div>
+        <div class="flow-row">
+          <div class="flow-line"></div>
+          <div class="flow-step">
+            <div class="flow-dot"><svg class="icon-svg icon-sm" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2.5" y="5" width="19" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="8.5" cy="12" r="2" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 16.5c0-1.7 1.4-2.9 3-2.9s3 1.2 3 2.9" stroke="currentColor" stroke-width="1.5"/><line x1="14.5" y1="9.5" x2="19" y2="9.5" stroke="currentColor" stroke-width="1.5"/><line x1="14.5" y1="13" x2="19" y2="13" stroke="currentColor" stroke-width="1.5"/></svg></div>
+            <h4>Identity Verification</h4>
+            <p class="product-sub">A person, confirmed in one pass</p>
+            <p class="product-desc">Aadhaar, PAN and mobile checks collapse into a single onboarding step instead of a stack of separate forms.</p>
+            <a class="product-link" href="#">View Identity Verification →</a>
+          </div>
+          <div class="flow-step">
+            <div class="flow-dot"><svg class="icon-svg icon-sm" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="3" width="16" height="18" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="7.5" y="7" width="2" height="2" fill="currentColor"/><rect x="14.5" y="7" width="2" height="2" fill="currentColor"/><rect x="7.5" y="11.5" width="2" height="2" fill="currentColor"/><rect x="14.5" y="11.5" width="2" height="2" fill="currentColor"/><rect x="9.5" y="16.5" width="5" height="4.5" fill="currentColor"/></svg></div>
+            <h4>Business Verification</h4>
+            <p class="product-sub">An entity, confirmed the same way</p>
+            <p class="product-desc">GST, CIN and Udyam checks confirm the business behind the individual, in the same flow.</p>
+            <a class="product-link" href="#">View Business Verification →</a>
+          </div>
+          <div class="flow-step">
+            <div class="flow-dot"><svg class="icon-svg icon-sm" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><line x1="15" y1="15" x2="20.5" y2="20.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h4>AML Screening</h4>
+            <p class="product-sub">Risk flagged before onboarding completes</p>
+            <p class="product-desc">Bank account, IFSC and UPI checks catch shell entities and laundering risk before the account exists.</p>
+            <a class="product-link" href="#">View AML Check →</a>
+          </div>
+          <div class="flow-step">
+            <div class="flow-dot"><svg class="icon-svg icon-sm" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5l7 2.6v5.6c0 4.8-3.1 8.4-7 9.8-3.9-1.4-7-5-7-9.8V5.1l7-2.6z" stroke="currentColor" stroke-width="1.6"/><path d="M8.7 12.2l2.3 2.3 4-4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h4>Fraud Check</h4>
+            <p class="product-sub">A live face, not just a document</p>
+            <p class="product-desc">Face match and liveness confirm the person onboarding is the one who was verified.</p>
+            <a class="product-link" href="#">View Fraud Prevention →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Module 3: Face Verification — interactive stacked deck -->
+      <article class="module-card module-deck">
+        <div class="module-flow-top">
+          <div class="module-flow-left">
+            <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2.5" y="8" width="19" height="10" rx="5" stroke="currentColor" stroke-width="1.5"/><line x1="7" y1="11" x2="7" y2="15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="5" y1="13" x2="9" y2="13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="15" cy="12" r="1" fill="currentColor"/><circle cx="17" cy="14.5" r="1" fill="currentColor"/></svg></div>
+            <div>
+              <span class="persona-tag">FACE VERIFICATION</span>
+              <h3>A face, verified three different ways.</h3>
+              <p class="persona-desc">Match, liveness, and crop — the checks that make facial verification reliable enough to stand alone or plug into any onboarding flow.</p>
+            </div>
+          </div>
+          <button class="btn-outline-pill">View Face Verification →</button>
+        </div>
+        <div class="deck-stage" id="deckStage">
+          <div class="deck-card is-active" data-id="0" tabindex="0" role="button" aria-pressed="true">
+            <div class="deck-full">
+              <h4>Face Match</h4>
+              <p class="product-sub">Confirms it's the same face, not just a face</p>
+              <p class="product-desc">Live capture is matched against the ID photo in real time, closing the gap between a document and the person holding it.</p>
+              <a class="product-link" href="#">View Fraud Prevention →</a>
+            </div>
+            <div class="deck-tab"><span>Face Match</span></div>
+          </div>
+          <div class="deck-card" data-id="1" tabindex="0" role="button" aria-pressed="false">
+            <div class="deck-full">
+              <h4>Liveness Detection</h4>
+              <p class="product-sub">A live person, not a photo of one</p>
+              <p class="product-desc">Liveness checks catch a printed photo or a screen replay before it ever reaches a match decision.</p>
+              <a class="product-link" href="#">View Fraud Prevention →</a>
+            </div>
+            <div class="deck-tab"><span>Liveness Detection</span></div>
+          </div>
+          <div class="deck-card" data-id="2" tabindex="0" role="button" aria-pressed="false">
+            <div class="deck-full">
+              <h4>Face Crop</h4>
+              <p class="product-sub">A clean face, extracted automatically</p>
+              <p class="product-desc">Automatically isolates a usable face region from a document or selfie, so downstream checks work on a clean input.</p>
+              <a class="product-link" href="#">View Fraud Prevention →</a>
+            </div>
+            <div class="deck-tab"><span>Face Crop</span></div>
+          </div>
+          <div class="deck-card" data-id="3" tabindex="0" role="button" aria-pressed="false">
+            <div class="deck-full">
+              <h4>OCR Verification</h4>
+              <p class="product-sub">The document, read and cross-checked</p>
+              <p class="product-desc">Extracts and verifies the printed details on an ID document itself, alongside the face it carries.</p>
+              <a class="product-link" href="#">View Fraud Prevention →</a>
+            </div>
+            <div class="deck-tab"><span>OCR Verification</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Module 4: PDD — hub and spokes -->
+      <article class="module-card module-hub">
+        <div class="module-flow-top">
+          <div class="module-flow-left">
+            <div class="persona-icon"><svg class="icon-svg " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><line x1="15" y1="15" x2="20.5" y2="20.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <div>
+              <span class="persona-tag">PDD</span>
+              <h3>Every post-disbursal document, one file.</h3>
+              <p class="persona-desc">Collection, OCR extraction, government record matching, and follow-up run as one file per loan instead of a spreadsheet tracked by hand.</p>
+            </div>
+          </div>
+          <button class="btn-outline-pill">View PDD →</button>
+        </div>
+        <div class="hub-stage">
+          <svg class="hub-lines" viewBox="0 0 900 520" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="450" y1="260" x2="320" y2="190" stroke="#dcdcd9" stroke-width="2"/>
+            <line x1="450" y1="260" x2="580" y2="190" stroke="#dcdcd9" stroke-width="2"/>
+            <line x1="450" y1="260" x2="320" y2="330" stroke="#dcdcd9" stroke-width="2"/>
+            <line x1="450" y1="260" x2="580" y2="330" stroke="#dcdcd9" stroke-width="2"/>
+          </svg>
+          <div class="hub-center"><span>Compliant Loan File</span></div>
+          <div class="hub-node hub-tl">
+            <h4>Document Collection</h4>
+            <p class="product-sub">Requested the moment disbursal completes</p>
+            <p class="product-desc">Borrowers get a single checklist instead of a scattered email chain chasing paperwork.</p>
+            <a class="product-link" href="#">View PDD →</a>
+          </div>
+          <div class="hub-node hub-tr">
+            <h4>OCR Extraction</h4>
+            <p class="product-sub">Read the moment it's uploaded</p>
+            <p class="product-desc">Scanned documents are parsed automatically — no manual data entry from a PDF.</p>
+            <a class="product-link" href="#">View AI/ML →</a>
+          </div>
+          <div class="hub-node hub-bl">
+            <h4>Govt Record Match</h4>
+            <p class="product-sub">Cross-checked against the source</p>
+            <p class="product-desc">Extracted data is matched against GST, EPFO and other government records, not just accepted at face value.</p>
+            <a class="product-link" href="#">View Business Verification →</a>
+          </div>
+          <div class="hub-node hub-br">
+            <h4>Automated Follow-up</h4>
+            <p class="product-sub">Chased without a human chasing</p>
+            <p class="product-desc">Missing or mismatched documents trigger an automatic follow-up instead of waiting on a manual review queue.</p>
+            <a class="product-link" href="#">View PDD →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ CONSULTATIVE CTA ============ -->
+  <section class="consultative-cta">
+    <h2>Ready to talk motor?</h2>
+    <button class="btn-solid-pill">Talk to our team</button>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-links-row">
+    <div class="footer-col">
+      <p class="footer-heading">Use Cases</p>
+      <p>Motor Insurance</p><p>Banking &amp; NBFC</p><p>Gaming</p><p>Retail</p><p>Background Verification</p><p>Digital Contracting</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading">Industries</p>
+      <p>Motor Insurance</p><p>Banking &amp; NBFC</p><p>Gaming</p><p>Retail</p><p>Background Verification</p><p>Digital Contracting</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading">Products</p>
+      <p>Motor Suite</p><p>Smart KYC Onboarding</p><p>Face Verification</p><p>ZoopSign</p><p>MSI</p><p>PDD</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading">Company</p>
+      <p>About</p><p>Contact</p><p>Career</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading">Sister sites</p>
+      <p>zoopsign.com ↗</p><p>iarservices.in ↗</p>
+    </div>
+  </div>
+
+  <hr class="footer-divider">
+
+  <div class="footer-bottom-row">
+    <div class="footer-brand-group">
+      <div class="footer-logo">ZOOP</div>
+      <p class="footer-address">Tower B, Panchsheel Business Park, Clover Park,<br>Viman Nagar, Pune, Maharashtra 411014</p>
+      <button class="footer-pill">sales@zoop.one</button>
+      <p class="footer-grievance-label">For any grievance related issues, contact us at:</p>
+      <button class="footer-pill">grievance@zoop.one</button>
+      <div class="footer-social-row">
+        <a class="social-chip" href="#" aria-label="LinkedIn"><svg class="icon-svg icon-social" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><rect x="6.5" y="10" width="2.4" height="8" fill="currentColor"/><circle cx="7.7" cy="6.7" r="1.4" fill="currentColor"/><path d="M11.5 18v-8h2.4v1.3c.6-.9 1.5-1.5 2.8-1.5 2 0 3.3 1.3 3.3 3.7V18h-2.4v-4.1c0-1.2-.5-2-1.7-2-1 0-1.7.7-1.9 1.4-.1.2-.1.5-.1.8V18z" fill="currentColor"/></svg></a>
+        <a class="social-chip" href="#" aria-label="Twitter"><svg class="icon-svg icon-social" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 3l7.5 9.4L3.4 21H6l5.8-6.6L16.5 21H21l-7.9-9.9L20.3 3H17.7l-5.3 6.1L8 3H3z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg></a>
+        <a class="social-chip" href="#" aria-label="Instagram"><svg class="icon-svg icon-social" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5.5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-trust-group">
+      <p class="footer-heading iso-heading">ISO CERTIFIED</p>
+      <div class="iso-badge-row">
+        <span class="iso-chip">ISO 27001:2022</span>
+        <span class="iso-chip">ISO 27017:2015</span>
+        <span class="iso-chip">ISO 27018:2019</span>
+        <span class="iso-chip">ISO 27701:2019</span>
+      </div>
+      <div class="plantation-callout">
+        <div class="leaf-badge"><svg class="icon-svg icon-lg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 19c-1.5-6 2-13 13-14 1 8-4 13-13 14z" fill="currentColor" opacity="0.9"/><path d="M6 18c3-4 5-7 11-11" stroke="#0b8f52" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+        <p>We celebrated the digitisation of 70 Lakh+ document pages with a plantation drive.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-legal-row">
+    <p>© Quagga Tech Pvt. Ltd. All rights reserved.</p>
+    <div class="footer-legal-links">
+      <a href="#">Terms &amp; Conditions</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
